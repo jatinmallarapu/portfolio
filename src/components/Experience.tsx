@@ -7,7 +7,7 @@ import './Experience.scss';
 const Experience: React.FC = () => {
   return (
     <section id="experience" className="experience-section">
-      <motion.h2 
+      <motion.h2
         className="section-title"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -17,44 +17,40 @@ const Experience: React.FC = () => {
         Work Experience
       </motion.h2>
 
-      <div className="timeline-container">
-        <div className="timeline-line"></div>
+      <div className="experience-list">
         {resumeData.experience.map((job, i) => (
-          <motion.div 
-            key={i} 
-            className={`timeline-item ${i % 2 === 0 ? 'left' : 'right'}`}
-            initial={{ opacity: 0, y: 30 }}
+          <motion.article
+            key={`${job.company}-${job.period}`}
+            className="experience-card"
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: i * 0.1 }}
+            transition={{ duration: 0.45, delay: Math.min(i * 0.08, 0.32) }}
           >
-            <div className="timeline-node">
+            <div className="experience-icon" aria-hidden="true">
               <FiBriefcase />
             </div>
 
-            <div className="timeline-card">
-              <div className="card-header">
-                <div>
+            <div className="experience-content">
+              <div className="experience-heading">
+                <div className="experience-identity">
                   <h3 className="job-role">{job.role}</h3>
                   <h4 className="job-company">{job.company}</h4>
                 </div>
-                <div className="meta-tags">
-                  <span className="tag period">
-                    <FiCalendar /> {job.period}
+
+                <div className="experience-meta">
+                  <span className="experience-tag">
+                    <FiCalendar aria-hidden="true" />
+                    <span>{job.period}</span>
                   </span>
-                  <span className="tag location">
-                    <FiMapPin /> {job.location}
+                  <span className="experience-tag">
+                    <FiMapPin aria-hidden="true" />
+                    <span>{job.location}</span>
                   </span>
                 </div>
               </div>
-
-              <ul className="bullet-list">
-                {job.achievements.map((item, j) => (
-                  <li key={j}>{item}</li>
-                ))}
-              </ul>
             </div>
-          </motion.div>
+          </motion.article>
         ))}
       </div>
     </section>
