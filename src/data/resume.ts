@@ -52,52 +52,40 @@ export const resumeData = {
   ],
   projects: [
     {
-      title: "SecureBot - Network Security Tutor & Quiz Bot",
-      tech: ["Python", "Streamlit", "LangChain", "ChromaDB", "Google Gemini", "HuggingFace", "RAG Pipelines"],
-      achievements: [
-        "Developed an AI-powered tutoring system using Retrieval-Augmented Generation (RAG) architecture to provide accurate, citation-backed responses for Network Security education.",
-        "Built a Tutor Agent for interactive Q&A and a Quiz Agent for generating multi-format practice quizzes using local PDF knowledge bases and Google Gemini.",
-        "Integrated ChromaDB for vector-based document retrieval, DuckDuckGo for web search fallback, and Streamlit for an interactive user interface."
-      ]
+      title: "Dispute Agent Evaluations",
+      url: "https://github.com/jatinmallarapu/DisputeAgentEvaluations",
+      description: "An evaluation-first card-dispute triage agent: the model proposes a structured recommendation, while deterministic evidence guards and regression gates control whether it can proceed. Uses synthetic cases and does not execute payments.",
+      tech: ["Python", "FastAPI", "Evaluation", "Guardrails"]
     },
     {
-      title: "Identifying and Flagging Toxic Language Using Attention Mechanism",
-      tech: ["Python", "NLP", "Neural Networks", "CNN-BiLSTM", "GloVe Embeddings"],
-      achievements: [
-        "Built a robust classification model to identify and flag toxic language in real-world scenarios using a CNN-BiLSTM model with an attention mechanism.",
-        "Handled imbalanced text datasets and utilized pre-trained GloVe embeddings to normalize and tokenize comments for multi-class classification.",
-        "Achieved an impressive 99.41% accuracy, providing a proactive approach for automated content moderation in online environments."
-      ]
+      title: "Revenue Operations Copilot",
+      url: "https://github.com/jatinmallarapu/RevenueOperationsCopilot",
+      description: "A revenue-team workbench for cited account research, evidence-backed CRM updates and customer-health views. A human reviews and approves every proposed notes-to-CRM change.",
+      tech: ["Python", "LangGraph", "DuckDB", "React"]
     },
     {
-      title: "Scalable Multi-Vendor Microservices Delivery Platform",
-      tech: ["Spring Boot", "Spring Cloud", "React.js", "TypeScript", "Kafka", "Docker", "AWS"],
-      achievements: [
-        "Architected and developed a scalable multi-vendor delivery platform using Spring Boot and Spring Cloud microservices architecture to independently manage restaurant, order, and delivery services, ensuring modularity and high scalability.",
-        "Designed and implemented a responsive frontend using React.js and TypeScript, integrating WebSockets to enable real-time order tracking and seamless user experience across dynamic updates.",
-        "Secured the platform using Spring Security with JWT authentication, role-based access control, and refresh tokens, ensuring robust authentication and authorization mechanisms across services.",
-        "Enhanced system reliability and deployment by integrating Kafka for real-time notifications, implementing automated backend testing with JUnit and Mockito, containerizing services using Docker, and deploying via CI/CD pipelines on AWS and Azure."
-      ]
+      title: "MR Sentinel",
+      url: "https://github.com/jatinmallarapu/mr-sentinel",
+      description: "A multi-agent merge-request review workflow for self-hosted vLLM or SGLang, with GitLab DevSecOps integration, changed-line citation checks and an evaluation gate. Model comparison remains pending GPU evaluation.",
+      tech: ["Python", "GitLab", "vLLM", "SGLang"]
     },
     {
-      title: "AI-Powered Smart Healthcare Management System",
-      tech: ["Spring Boot", "Spring AI", "FastAPI", "MySQL", "Azure", "Docker"],
-      achievements: [
-        "Built a healthcare platform using Spring Boot microservices integrated with Eureka and an API Gateway to streamline request routing and improve overall system efficiency.",
-        "Incorporated a Spring AI RAG-based chatbot to deliver medical insights, along with a FastAPI microservice leveraging fine-tuned deep learning models for cancer detection.",
-        "Handled structured patient data using MySQL and JDBC while maintaining clean version control practices through Git-based workflows.",
-        "Deployed the platform on Azure by provisioning and configuring cloud resources to ensure high availability, stable system performance, efficient load handling, and reliable inter-service communication across distributed microservices."
-      ]
+      title: "Attention Acceleration Bench",
+      url: "https://github.com/jatinmallarapu/attention-accel-bench",
+      description: "Triton kernels and reproducible GPU measurements for transformer attention, RMSNorm and KV-cache strategies, checked against reference implementations.",
+      tech: ["PyTorch", "Triton", "CUDA", "Benchmarking"]
     },
     {
-      title: "Full-Stack Community Management System",
-      tech: ["Spring Boot", "Spring Security", "JSP", "Thymeleaf", "WebSockets", "Docker"],
-      achievements: [
-        "Designed a unified resident platform using Spring Boot and Spring Security to centralize management of residents, events, and payment workflows in a streamlined system.",
-        "Created interactive dashboards using JSP, Thymeleaf, and CSS, integrating WebSockets for real-time chat functionality while enforcing secure access across application routes.",
-        "Implemented role-based access control and CSRF protection to ensure secure user interactions and maintain data integrity throughout the platform.",
-        "Containerized the application using Docker for consistent deployment environments and coordinated version control and team workflows through Git."
-      ]
+      title: "StreetDelta",
+      url: "https://github.com/jatinmallarapu/StreetDelta",
+      description: "A Chicago map-review prototype that triangulates street-level camera bearings, compares candidate features with a map baseline and serves a ranked review queue. Real-world perception metrics remain pending.",
+      tech: ["Python", "FastAPI", "PostGIS", "MapLibre"]
+    },
+    {
+      title: "Valhall Ops Copilot",
+      url: "https://github.com/jatinmallarapu/ValhallOperationsCopilot",
+      description: "An evidence-first industrial operations assistant with LangGraph specialists and a React workspace. The demo uses generated signals and synthetic procedures; live Cognite Data Fusion access is not verified.",
+      tech: ["Python", "LangGraph", "React", "Cognite SDK"]
     }
   ],
   education: [

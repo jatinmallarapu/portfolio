@@ -6,7 +6,7 @@ import './Projects.scss';
 const Projects = () => {
   return (
     <section id="projects" className="projects-section">
-      <motion.h2 
+      <motion.h2
         className="section-title"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -18,38 +18,45 @@ const Projects = () => {
 
       <ul className="projects-grid">
         {resumeData.projects.map((project, i) => (
-          <motion.li 
-            key={i} 
+          <motion.li
+            key={project.url}
             className="project-card"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: i * 0.1 }}
+            transition={{ duration: 0.45, delay: Math.min(i * 0.06, 0.3) }}
           >
             <div className="project-content">
               <div>
                 <header>
                   <div className="project-top">
-                    <div className="folder">
+                    <div className="folder" aria-hidden="true">
                       <FiExternalLink />
                     </div>
                     <div className="project-links">
-                      <a href={resumeData.github} aria-label="GitHub Link" target="_blank" rel="noreferrer">
+                      <a
+                        href={project.url}
+                        aria-label={`Open ${project.title} on GitHub`}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
                         <FiGithub />
                       </a>
                     </div>
                   </div>
                   <h3 className="project-title">
-                    <a href={resumeData.github} target="_blank" rel="noreferrer">{project.title}</a>
+                    <a href={project.url} target="_blank" rel="noreferrer">
+                      {project.title}
+                    </a>
                   </h3>
                   <div className="project-description">
-                    <p>{project.achievements[0]}</p>
+                    <p>{project.description}</p>
                   </div>
                 </header>
                 <footer>
                   <ul className="project-tech-list">
-                    {project.tech.map((tech, j) => (
-                      <li key={j}>{tech}</li>
+                    {project.tech.map((tech) => (
+                      <li key={tech}>{tech}</li>
                     ))}
                   </ul>
                 </footer>
