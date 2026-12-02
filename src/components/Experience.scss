@@ -5,7 +5,7 @@
   .timeline-container {
     position: relative;
     width: 100%;
-    max-width: 1000px;
+    max-width: 1180px;
     margin: 40px auto 0;
   }
 
@@ -18,16 +18,17 @@
     background: linear-gradient(
       180deg,
       var(--accent) 0%,
-      rgba(59, 130, 246, 0.4) 50%,
-      rgba(35, 53, 84, 0.2) 100%
+      rgba(59, 130, 246, 0.36) 52%,
+      rgba(35, 53, 84, 0.16) 100%
     );
     transform: translateX(-50%);
   }
 
   .timeline-item {
     position: relative;
+    box-sizing: border-box;
     width: 50%;
-    margin-bottom: 28px;
+    margin-bottom: 24px;
 
     &:last-child {
       margin-bottom: 0;
@@ -46,36 +47,36 @@
       background: var(--bg-primary);
       color: var(--accent);
       font-size: 14px;
-      box-shadow: 0 0 12px rgba(100, 255, 218, 0.25);
+      box-shadow: 0 0 12px rgba(100, 255, 218, 0.22);
     }
 
     .timeline-card {
-      min-height: 112px;
+      min-height: 132px;
       padding: 20px 22px;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 12px;
-      background:
-        linear-gradient(115deg, rgba(100, 255, 218, 0.035), transparent 48%),
-        var(--bg-secondary);
+      border-radius: 14px;
+      background: var(--bg-secondary);
       transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 
       &:hover {
         transform: translateY(-3px);
-        border-color: rgba(100, 255, 218, 0.3);
-        box-shadow: 0 10px 30px -12px rgba(2, 12, 27, 0.7);
+        border-color: rgba(100, 255, 218, 0.34);
+        box-shadow: 0 12px 30px -16px rgba(2, 12, 27, 0.8);
       }
     }
 
     .card-header {
       display: flex;
-      min-height: 70px;
+      min-height: 90px;
       flex-direction: column;
+      align-items: flex-start;
       justify-content: center;
-      gap: 14px;
+      gap: 13px;
+      text-align: left;
     }
 
     .job-role {
-      margin: 0 0 4px;
+      margin: 0 0 5px;
       color: var(--text-primary);
       font-size: 18px;
       font-weight: 700;
@@ -92,6 +93,7 @@
 
     .meta-tags {
       display: flex;
+      justify-content: flex-start;
       flex-wrap: wrap;
       gap: 8px;
 
@@ -106,7 +108,7 @@
         color: var(--text-secondary);
         font-family: var(--font-mono);
         font-size: 10px;
-        line-height: 1.35;
+        line-height: 1.4;
 
         svg {
           flex: 0 0 auto;
@@ -117,39 +119,26 @@
 
     &.left {
       left: 0;
-      padding-right: 35px;
+      padding-right: 32px;
 
       .timeline-node {
         right: -17px;
-      }
-
-      .card-header {
-        align-items: flex-end;
-        text-align: right;
-      }
-
-      .meta-tags {
-        justify-content: flex-end;
       }
     }
 
     &.right {
       left: 50%;
-      padding-left: 35px;
+      padding-left: 32px;
 
       .timeline-node {
         left: -17px;
       }
-
-      .card-header {
-        align-items: flex-start;
-      }
     }
   }
 
-  @media (max-width: 868px) {
+  @media (max-width: 900px) {
     .timeline-container {
-      padding-left: 25px;
+      padding-left: 27px;
     }
 
     .timeline-line {
@@ -159,7 +148,7 @@
 
     .timeline-item {
       width: 100%;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
 
       &.left,
       &.right {
@@ -175,26 +164,31 @@
           height: 26px;
           font-size: 11px;
         }
-
-        .card-header {
-          align-items: flex-start;
-          text-align: left;
-        }
-
-        .meta-tags {
-          justify-content: flex-start;
-        }
       }
     }
   }
 
-  @media (max-width: 480px) {
+  @media (max-width: 520px) {
     .timeline-item .timeline-card {
+      min-height: 0;
       padding: 17px;
+    }
+
+    .timeline-item .card-header {
+      min-height: 0;
+      gap: 11px;
     }
 
     .timeline-item .job-role {
       font-size: 16px;
+    }
+
+    .timeline-item .meta-tags {
+      gap: 6px;
+
+      .tag {
+        font-size: 9px;
+      }
     }
   }
 }
