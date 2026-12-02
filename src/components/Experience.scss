@@ -69,10 +69,14 @@
       display: flex;
       min-height: 90px;
       flex-direction: column;
-      align-items: flex-start;
+      align-items: stretch;
       justify-content: center;
-      gap: 13px;
+      gap: 14px;
       text-align: left;
+    }
+
+    .job-identity {
+      min-width: 0;
     }
 
     .job-role {
@@ -93,7 +97,8 @@
 
     .meta-tags {
       display: flex;
-      justify-content: flex-start;
+      width: 100%;
+      justify-content: space-between;
       flex-wrap: wrap;
       gap: 8px;
 
@@ -177,6 +182,10 @@
     .timeline-item .card-header {
       min-height: 0;
       gap: 11px;
+    }
+
+    .timeline-item .meta-tags {
+      justify-content: flex-start;
     }
 
     .timeline-item .job-role {
