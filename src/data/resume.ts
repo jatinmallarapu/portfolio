@@ -35,7 +35,7 @@ export const resumeData = {
       role: "Machine Learning Engineer",
       company: "Steward Health Care",
       location: "Dallas, TX",
-      period: "Feb 2025 -- Aug 2025"
+      period: "Feb 2025 -- Jul 2025"
     },
     {
       role: "Data Scientist",
