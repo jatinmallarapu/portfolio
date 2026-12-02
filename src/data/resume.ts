@@ -29,59 +29,25 @@ export const resumeData = {
       role: "Senior AI/ML Engineer",
       company: "U.S. Bank",
       location: "Irving, TX",
-      period: "Sep 2025 -- Present",
-      achievements: [
-        "Developed scalable AI/ML solutions using Python, TensorFlow, PyTorch, Scikit-learn, XGBoost, and Apache Spark for banking risk analytics and fraud detection, improving fraud-flag precision by 22%.",
-        "Built and optimized Supervised, Unsupervised, and Deep Learning models using Feature Engineering and Hyperparameter Tuning, lifting model accuracy by 15% across risk-scoring use cases.",
-        "Designed Generative AI applications using LLMs, Transformers, Hugging Face, LangChain, and PEFT/LoRA for intelligent document processing, cutting manual review time by 40%.",
-        "Developed RAG Architecture, Agentic AI, and Multi-Agent Systems with Vector Databases (FAISS, Pinecone), reducing enterprise knowledge-retrieval latency by 30%.",
-        "Deployed scalable Flask and REST API services with Docker and Kubernetes supporting Real-Time and Batch Inference for over 1M+ daily transactions.",
-        "Implemented MLOps/LLMOps pipelines using MLflow, Kubeflow, and CI/CD Pipelines, reducing model deployment cycle time from weeks to under 48 hours.",
-        "Processed large-scale banking datasets using Apache Spark, ETL Pipelines, and Apache Airflow across AWS (SageMaker, S3, Lambda) and GCP (Vertex AI), improving pipeline throughput by 25%.",
-        "Applied Explainable AI (XAI) and Responsible AI practices to strengthen model governance and regulatory compliance across all production deployments.",
-        "Collaborated in Agile/Scrum environments on System Design and Solution Architecture, driving end-to-end delivery of enterprise-scale AI solutions."
-      ]
+      period: "Sep 2025 -- Present"
     },
     {
       role: "Machine Learning Engineer",
       company: "Steward Health Care",
       location: "Dallas, TX",
-      period: "Feb 2025 -- Aug 2025",
-      achievements: [
-        "Designed Machine Learning and Deep Learning solutions using Python, TensorFlow, PyTorch, and XGBoost to improve medication adherence prediction, boosting model accuracy by 17%.",
-        "Engineered scalable ETL and Data Pipelines using Apache Spark, PySpark, and Pandas for high-volume clinical datasets, reducing pipeline runtime by 28%.",
-        "Built Generative AI applications using LLMs, Hugging Face, LangChain, and RAG Architecture to automate clinical document search, saving an estimated 10+ hours/week of manual lookup.",
-        "Developed secure FastAPI, Flask, and REST API services with Docker and Kubernetes for Real-Time and Batch Inference in enterprise AI applications.",
-        "Automated model lifecycle management using MLflow, Kubeflow, Apache Airflow, and CI/CD Pipelines, cutting model release time by 30%.",
-        "Leveraged Microsoft Azure (Azure ML) to train and deploy models while applying Explainable AI (XAI) and A/B Testing to validate a 12% lift in production performance.",
-        "Partnered with healthcare stakeholders in Agile/Scrum environments on System Design and Solution Architecture for pharmacy-focused AI solutions."
-      ]
+      period: "Feb 2025 -- Aug 2025"
     },
     {
       role: "Data Scientist",
       company: "BT Group",
       location: "Bangalore, India",
-      period: "Jun 2023 -- Jun 2024",
-      achievements: [
-        "Analyzed large-scale telecom datasets using Python, SQL, Pandas, and Scikit-learn, improving customer churn prediction accuracy by 19%.",
-        "Built predictive models using XGBoost, LightGBM, Logistic Regression, and Random Forest with Feature Engineering, driving a 14% increase in customer segmentation precision.",
-        "Developed Time Series Forecasting solutions with Apache Spark, ETL Pipelines, and Apache Airflow to forecast network demand, improving capacity planning accuracy by 20%.",
-        "Created interactive dashboards using Power BI, Tableau, and Matplotlib, enabling real-time KPI monitoring for 5+ executive stakeholder teams.",
-        "Collaborated with cross-functional teams in Agile/Scrum environments, applying AWS and Data Warehousing best practices to enterprise reporting."
-      ]
+      period: "Jun 2023 -- Jun 2024"
     },
     {
       role: "Data Scientist",
       company: "Razorpay",
       location: "Bangalore, India",
-      period: "Jan 2022 -- May 2023",
-      achievements: [
-        "Collected and analyzed digital payment data using Python, SQL, Pandas, and MySQL, identifying transaction trends across 2M+ monthly records.",
-        "Built machine learning models using Scikit-learn, XGBoost, and LightGBM for payment success prediction and fraud pattern identification, improving fraud detection rate by 16%.",
-        "Developed PySpark and Apache Spark ETL Pipelines to process high-volume payment records, improving data quality and reporting efficiency by 25%.",
-        "Applied Time Series Forecasting and anomaly detection to monitor payment gateway performance, reducing false-positive fraud alerts by 12%.",
-        "Delivered interactive Power BI and Tableau dashboards while collaborating with product managers in Agile/Scrum teams."
-      ]
+      period: "Jan 2022 -- May 2023"
     }
   ],
   projects: [
